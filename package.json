@@ -1,0 +1,18 @@
+{
+  "name": "ship-now",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API ShipNow — pre-entrega del Módulo 1",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.13.0"
+  }
+}
